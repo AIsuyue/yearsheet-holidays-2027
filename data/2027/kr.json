@@ -1,0 +1,63 @@
+{
+  "year": 2027,
+  "code": "KR",
+  "name": "South Korea",
+  "nameZh": "韩国",
+  "holidays": [
+    {
+      "date": "2027-01-01",
+      "name": "신정 / New Year",
+      "nameZh": "元旦"
+    },
+    {
+      "date": "2027-02-06",
+      "name": "설날 / Seollal",
+      "nameZh": "春节"
+    },
+    {
+      "date": "2027-03-01",
+      "name": "삼일절 / Independence Movement",
+      "nameZh": "三一节"
+    },
+    {
+      "date": "2027-05-05",
+      "name": "어린이날 / Children's Day",
+      "nameZh": "儿童节"
+    },
+    {
+      "date": "2027-05-13",
+      "name": "부처님오신날 / Buddha's Birthday",
+      "nameZh": "佛诞日"
+    },
+    {
+      "date": "2027-06-06",
+      "name": "현충일 / Memorial Day",
+      "nameZh": "显忠日"
+    },
+    {
+      "date": "2027-08-15",
+      "name": "광복절 / Liberation Day",
+      "nameZh": "光复节"
+    },
+    {
+      "date": "2027-09-15",
+      "name": "추석 / Chuseok",
+      "nameZh": "中秋节"
+    },
+    {
+      "date": "2027-10-03",
+      "name": "개천절 / National Foundation",
+      "nameZh": "开天节"
+    },
+    {
+      "date": "2027-10-09",
+      "name": "한글날 / Hangul Day",
+      "nameZh": "韩文日"
+    },
+    {
+      "date": "2027-12-25",
+      "name": "기독탄신일 / Christmas",
+      "nameZh": "圣诞节"
+    }
+  ]
+}

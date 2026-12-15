@@ -1,0 +1,63 @@
+{
+  "year": 2027,
+  "code": "CA",
+  "name": "Canada",
+  "nameZh": "加拿大",
+  "holidays": [
+    {
+      "date": "2027-01-01",
+      "name": "New Year's Day",
+      "nameZh": "元旦"
+    },
+    {
+      "date": "2027-03-26",
+      "name": "Good Friday",
+      "nameZh": "耶稣受难日"
+    },
+    {
+      "date": "2027-05-24",
+      "name": "Victoria Day",
+      "nameZh": "维多利亚日"
+    },
+    {
+      "date": "2027-07-01",
+      "name": "Canada Day",
+      "nameZh": "加拿大国庆日"
+    },
+    {
+      "date": "2027-08-02",
+      "name": "Civic Holiday",
+      "nameZh": "公民假日"
+    },
+    {
+      "date": "2027-09-06",
+      "name": "Labour Day",
+      "nameZh": "劳动节"
+    },
+    {
+      "date": "2027-09-30",
+      "name": "Truth & Reconciliation",
+      "nameZh": "真相与和解日"
+    },
+    {
+      "date": "2027-10-11",
+      "name": "Thanksgiving",
+      "nameZh": "感恩节"
+    },
+    {
+      "date": "2027-11-11",
+      "name": "Remembrance Day",
+      "nameZh": "国殇日"
+    },
+    {
+      "date": "2027-12-25",
+      "name": "Christmas Day",
+      "nameZh": "圣诞节"
+    },
+    {
+      "date": "2027-12-26",
+      "name": "Boxing Day",
+      "nameZh": "节礼日"
+    }
+  ]
+}

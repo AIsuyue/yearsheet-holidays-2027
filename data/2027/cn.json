@@ -1,0 +1,83 @@
+{
+  "year": 2027,
+  "code": "CN",
+  "name": "China (Mainland)",
+  "nameZh": "中国大陆",
+  "holidays": [
+    {
+      "date": "2027-01-01",
+      "name": "New Year's Day",
+      "nameZh": "元旦"
+    },
+    {
+      "date": "2027-02-06",
+      "name": "Spring Festival",
+      "nameZh": "春节"
+    },
+    {
+      "date": "2027-02-07",
+      "name": "Spring Festival",
+      "nameZh": "春节假期"
+    },
+    {
+      "date": "2027-02-08",
+      "name": "Spring Festival",
+      "nameZh": "春节假期"
+    },
+    {
+      "date": "2027-02-09",
+      "name": "Spring Festival",
+      "nameZh": "春节假期"
+    },
+    {
+      "date": "2027-02-10",
+      "name": "Spring Festival",
+      "nameZh": "春节假期"
+    },
+    {
+      "date": "2027-02-11",
+      "name": "Spring Festival",
+      "nameZh": "春节假期"
+    },
+    {
+      "date": "2027-02-12",
+      "name": "Spring Festival",
+      "nameZh": "春节假期"
+    },
+    {
+      "date": "2027-04-05",
+      "name": "Qingming Festival",
+      "nameZh": "清明节"
+    },
+    {
+      "date": "2027-05-01",
+      "name": "Labour Day",
+      "nameZh": "劳动节"
+    },
+    {
+      "date": "2027-06-09",
+      "name": "Dragon Boat Festival",
+      "nameZh": "端午节"
+    },
+    {
+      "date": "2027-09-15",
+      "name": "Mid-Autumn Festival",
+      "nameZh": "中秋节"
+    },
+    {
+      "date": "2027-10-01",
+      "name": "National Day",
+      "nameZh": "国庆节"
+    },
+    {
+      "date": "2027-10-02",
+      "name": "National Day",
+      "nameZh": "国庆假期"
+    },
+    {
+      "date": "2027-10-03",
+      "name": "National Day",
+      "nameZh": "国庆假期"
+    }
+  ]
+}

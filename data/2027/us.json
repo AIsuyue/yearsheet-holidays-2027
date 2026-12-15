@@ -1,0 +1,63 @@
+{
+  "year": 2027,
+  "code": "US",
+  "name": "United States",
+  "nameZh": "美国",
+  "holidays": [
+    {
+      "date": "2027-01-01",
+      "name": "New Year's Day",
+      "nameZh": "元旦"
+    },
+    {
+      "date": "2027-01-18",
+      "name": "MLK Jr. Day",
+      "nameZh": "马丁·路德·金纪念日"
+    },
+    {
+      "date": "2027-02-15",
+      "name": "Presidents' Day",
+      "nameZh": "总统日"
+    },
+    {
+      "date": "2027-05-31",
+      "name": "Memorial Day",
+      "nameZh": "阵亡将士纪念日"
+    },
+    {
+      "date": "2027-06-18",
+      "name": "Juneteenth (Obs.)",
+      "nameZh": "六月节（补休）"
+    },
+    {
+      "date": "2027-07-05",
+      "name": "Independence Day (Obs.)",
+      "nameZh": "独立日（补休）"
+    },
+    {
+      "date": "2027-09-06",
+      "name": "Labor Day",
+      "nameZh": "劳动节"
+    },
+    {
+      "date": "2027-10-11",
+      "name": "Columbus Day",
+      "nameZh": "哥伦布日"
+    },
+    {
+      "date": "2027-11-11",
+      "name": "Veterans Day",
+      "nameZh": "退伍军人节"
+    },
+    {
+      "date": "2027-11-25",
+      "name": "Thanksgiving Day",
+      "nameZh": "感恩节"
+    },
+    {
+      "date": "2027-12-24",
+      "name": "Christmas Day (Obs.)",
+      "nameZh": "圣诞节（补休）"
+    }
+  ]
+}

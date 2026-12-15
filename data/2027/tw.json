@@ -1,0 +1,63 @@
+{
+  "year": 2027,
+  "code": "TW",
+  "name": "Taiwan",
+  "nameZh": "中国台湾",
+  "holidays": [
+    {
+      "date": "2027-01-01",
+      "name": "Founding Day",
+      "nameZh": "开国纪念日"
+    },
+    {
+      "date": "2027-02-05",
+      "name": "Lunar New Year's Eve",
+      "nameZh": "农历除夕"
+    },
+    {
+      "date": "2027-02-06",
+      "name": "Lunar New Year",
+      "nameZh": "春节"
+    },
+    {
+      "date": "2027-02-07",
+      "name": "Lunar New Year",
+      "nameZh": "初二"
+    },
+    {
+      "date": "2027-02-08",
+      "name": "Lunar New Year",
+      "nameZh": "初三"
+    },
+    {
+      "date": "2027-02-28",
+      "name": "Peace Memorial Day",
+      "nameZh": "和平纪念日"
+    },
+    {
+      "date": "2027-04-04",
+      "name": "Children's Day",
+      "nameZh": "儿童节"
+    },
+    {
+      "date": "2027-04-05",
+      "name": "Tomb Sweeping Day",
+      "nameZh": "清明节"
+    },
+    {
+      "date": "2027-06-09",
+      "name": "Dragon Boat Festival",
+      "nameZh": "端午节"
+    },
+    {
+      "date": "2027-09-15",
+      "name": "Mid-Autumn Festival",
+      "nameZh": "中秋节"
+    },
+    {
+      "date": "2027-10-10",
+      "name": "National Day",
+      "nameZh": "国庆日"
+    }
+  ]
+}

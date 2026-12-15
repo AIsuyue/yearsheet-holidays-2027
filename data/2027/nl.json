@@ -1,0 +1,58 @@
+{
+  "year": 2027,
+  "code": "NL",
+  "name": "Netherlands",
+  "nameZh": "荷兰",
+  "holidays": [
+    {
+      "date": "2027-01-01",
+      "name": "Nieuwjaarsdag",
+      "nameZh": "元旦"
+    },
+    {
+      "date": "2027-03-26",
+      "name": "Goede Vrijdag",
+      "nameZh": "耶稣受难日"
+    },
+    {
+      "date": "2027-03-28",
+      "name": "Eerste Paasdag",
+      "nameZh": "复活节"
+    },
+    {
+      "date": "2027-03-29",
+      "name": "Tweede Paasdag",
+      "nameZh": "复活节星期一"
+    },
+    {
+      "date": "2027-04-27",
+      "name": "Koningsdag",
+      "nameZh": "国王日"
+    },
+    {
+      "date": "2027-05-05",
+      "name": "Bevrijdingsdag",
+      "nameZh": "解放日"
+    },
+    {
+      "date": "2027-05-06",
+      "name": "Hemelvaartsdag",
+      "nameZh": "耶稣升天节"
+    },
+    {
+      "date": "2027-05-17",
+      "name": "Tweede Pinksterdag",
+      "nameZh": "圣灵降临节星期一"
+    },
+    {
+      "date": "2027-12-25",
+      "name": "Eerste Kerstdag",
+      "nameZh": "圣诞节"
+    },
+    {
+      "date": "2027-12-26",
+      "name": "Tweede Kerstdag",
+      "nameZh": "节礼日"
+    }
+  ]
+}

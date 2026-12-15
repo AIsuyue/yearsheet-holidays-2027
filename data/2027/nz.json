@@ -1,0 +1,58 @@
+{
+  "year": 2027,
+  "code": "NZ",
+  "name": "New Zealand",
+  "nameZh": "新西兰",
+  "holidays": [
+    {
+      "date": "2027-01-01",
+      "name": "New Year's Day",
+      "nameZh": "元旦"
+    },
+    {
+      "date": "2027-02-06",
+      "name": "Waitangi Day",
+      "nameZh": "怀唐伊日"
+    },
+    {
+      "date": "2027-03-26",
+      "name": "Good Friday",
+      "nameZh": "耶稣受难日"
+    },
+    {
+      "date": "2027-03-29",
+      "name": "Easter Monday",
+      "nameZh": "复活节星期一"
+    },
+    {
+      "date": "2027-04-26",
+      "name": "Anzac Day (Obs.)",
+      "nameZh": "澳新军团日（补休）"
+    },
+    {
+      "date": "2027-06-07",
+      "name": "King's Birthday",
+      "nameZh": "国王诞辰"
+    },
+    {
+      "date": "2027-07-02",
+      "name": "Matariki",
+      "nameZh": "毛利新年"
+    },
+    {
+      "date": "2027-10-25",
+      "name": "Labour Day",
+      "nameZh": "劳动节"
+    },
+    {
+      "date": "2027-12-25",
+      "name": "Christmas Day",
+      "nameZh": "圣诞节"
+    },
+    {
+      "date": "2027-12-26",
+      "name": "Boxing Day",
+      "nameZh": "节礼日"
+    }
+  ]
+}

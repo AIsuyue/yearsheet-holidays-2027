@@ -1,0 +1,43 @@
+{
+  "year": 2027,
+  "code": "MX",
+  "name": "Mexico",
+  "nameZh": "墨西哥",
+  "holidays": [
+    {
+      "date": "2027-01-01",
+      "name": "Año Nuevo",
+      "nameZh": "元旦"
+    },
+    {
+      "date": "2027-02-01",
+      "name": "Día de la Constitución",
+      "nameZh": "宪法日"
+    },
+    {
+      "date": "2027-03-15",
+      "name": "Natalicio de Benito Juárez",
+      "nameZh": "华雷斯诞辰"
+    },
+    {
+      "date": "2027-05-01",
+      "name": "Día del Trabajo",
+      "nameZh": "劳动节"
+    },
+    {
+      "date": "2027-09-16",
+      "name": "Día de la Independencia",
+      "nameZh": "独立日"
+    },
+    {
+      "date": "2027-11-15",
+      "name": "Revolución Mexicana",
+      "nameZh": "革命纪念日"
+    },
+    {
+      "date": "2027-12-25",
+      "name": "Navidad",
+      "nameZh": "圣诞节"
+    }
+  ]
+}

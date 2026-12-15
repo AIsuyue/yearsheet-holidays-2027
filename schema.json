@@ -1,0 +1,113 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/AIsuyue/yearsheet-holidays-2027/blob/main/schema.json",
+  "title": "YearSheet 2027 Public Holidays Schema",
+  "description": "Schema for data/2027/all.json and data/2027/<cc>.json.",
+  "oneOf": [
+    {
+      "type": "object",
+      "required": [
+        "year",
+        "countries"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "year": {
+          "type": "integer",
+          "const": 2027
+        },
+        "countries": {
+          "type": "object",
+          "additionalProperties": {
+            "$ref": "#/$defs/country"
+          }
+        }
+      }
+    },
+    {
+      "type": "object",
+      "required": [
+        "year",
+        "code",
+        "name",
+        "nameZh",
+        "holidays"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "year": {
+          "type": "integer",
+          "const": 2027
+        },
+        "code": {
+          "type": "string",
+          "pattern": "^[A-Z]{2}$"
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "nameZh": {
+          "type": "string",
+          "minLength": 1
+        },
+        "holidays": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/holiday"
+          }
+        }
+      }
+    }
+  ],
+  "$defs": {
+    "country": {
+      "type": "object",
+      "required": [
+        "name",
+        "nameZh",
+        "holidays"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "nameZh": {
+          "type": "string",
+          "minLength": 1
+        },
+        "holidays": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/holiday"
+          }
+        }
+      }
+    },
+    "holiday": {
+      "type": "object",
+      "required": [
+        "date",
+        "name",
+        "nameZh"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "date": {
+          "type": "string",
+          "pattern": "^2027-(0[1-9]|1[0-2])-(0[1-9]|[12][0-9]|3[01])$"
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "nameZh": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    }
+  }
+}

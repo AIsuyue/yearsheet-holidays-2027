@@ -1,0 +1,58 @@
+{
+  "year": 2027,
+  "code": "IE",
+  "name": "Ireland",
+  "nameZh": "爱尔兰",
+  "holidays": [
+    {
+      "date": "2027-01-01",
+      "name": "New Year's Day",
+      "nameZh": "元旦"
+    },
+    {
+      "date": "2027-02-01",
+      "name": "St. Brigid's Day",
+      "nameZh": "圣布里吉德节"
+    },
+    {
+      "date": "2027-03-17",
+      "name": "St. Patrick's Day",
+      "nameZh": "圣帕特里克节"
+    },
+    {
+      "date": "2027-03-29",
+      "name": "Easter Monday",
+      "nameZh": "复活节星期一"
+    },
+    {
+      "date": "2027-05-03",
+      "name": "May Bank Holiday",
+      "nameZh": "五月银行假日"
+    },
+    {
+      "date": "2027-06-07",
+      "name": "June Bank Holiday",
+      "nameZh": "六月银行假日"
+    },
+    {
+      "date": "2027-08-02",
+      "name": "August Bank Holiday",
+      "nameZh": "八月银行假日"
+    },
+    {
+      "date": "2027-10-25",
+      "name": "October Bank Holiday",
+      "nameZh": "十月银行假日"
+    },
+    {
+      "date": "2027-12-25",
+      "name": "Christmas Day",
+      "nameZh": "圣诞节"
+    },
+    {
+      "date": "2027-12-26",
+      "name": "St. Stephen's Day",
+      "nameZh": "圣斯蒂芬日"
+    }
+  ]
+}

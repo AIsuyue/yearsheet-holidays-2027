@@ -1,0 +1,53 @@
+{
+  "year": 2027,
+  "code": "DE",
+  "name": "Germany",
+  "nameZh": "德国",
+  "holidays": [
+    {
+      "date": "2027-01-01",
+      "name": "Neujahr",
+      "nameZh": "元旦"
+    },
+    {
+      "date": "2027-03-26",
+      "name": "Karfreitag",
+      "nameZh": "耶稣受难日"
+    },
+    {
+      "date": "2027-03-29",
+      "name": "Ostermontag",
+      "nameZh": "复活节星期一"
+    },
+    {
+      "date": "2027-05-01",
+      "name": "Tag der Arbeit",
+      "nameZh": "劳动节"
+    },
+    {
+      "date": "2027-05-06",
+      "name": "Christi Himmelfahrt",
+      "nameZh": "耶稣升天节"
+    },
+    {
+      "date": "2027-05-17",
+      "name": "Pfingstmontag",
+      "nameZh": "圣灵降临节星期一"
+    },
+    {
+      "date": "2027-10-03",
+      "name": "Tag der Deutschen Einheit",
+      "nameZh": "德国统一日"
+    },
+    {
+      "date": "2027-12-25",
+      "name": "1. Weihnachtstag",
+      "nameZh": "圣诞节"
+    },
+    {
+      "date": "2027-12-26",
+      "name": "2. Weihnachtstag",
+      "nameZh": "节礼日"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "year": 2027,
+  "code": "ES",
+  "name": "Spain",
+  "nameZh": "西班牙",
+  "holidays": [
+    {
+      "date": "2027-01-01",
+      "name": "Año Nuevo",
+      "nameZh": "元旦"
+    },
+    {
+      "date": "2027-01-06",
+      "name": "Epifanía del Señor",
+      "nameZh": "主显节"
+    },
+    {
+      "date": "2027-03-26",
+      "name": "Viernes Santo",
+      "nameZh": "耶稣受难日"
+    },
+    {
+      "date": "2027-05-01",
+      "name": "Fiesta del Trabajo",
+      "nameZh": "劳动节"
+    },
+    {
+      "date": "2027-08-15",
+      "name": "Asunción de la Virgen",
+      "nameZh": "圣母升天节"
+    },
+    {
+      "date": "2027-10-12",
+      "name": "Fiesta Nacional",
+      "nameZh": "国庆节"
+    },
+    {
+      "date": "2027-11-01",
+      "name": "Todos los Santos",
+      "nameZh": "万圣节"
+    },
+    {
+      "date": "2027-12-06",
+      "name": "Día de la Constitución",
+      "nameZh": "宪法日"
+    },
+    {
+      "date": "2027-12-08",
+      "name": "Inmaculada Concepción",
+      "nameZh": "圣母无染原罪节"
+    },
+    {
+      "date": "2027-12-25",
+      "name": "Navidad",
+      "nameZh": "圣诞节"
+    }
+  ]
+}

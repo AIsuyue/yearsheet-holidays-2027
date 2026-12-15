@@ -1,0 +1,48 @@
+{
+  "year": 2027,
+  "code": "IN",
+  "name": "India",
+  "nameZh": "印度",
+  "holidays": [
+    {
+      "date": "2027-01-26",
+      "name": "Republic Day",
+      "nameZh": "共和国日"
+    },
+    {
+      "date": "2027-03-22",
+      "name": "Holi",
+      "nameZh": "洒红节"
+    },
+    {
+      "date": "2027-03-26",
+      "name": "Good Friday",
+      "nameZh": "耶稣受难日"
+    },
+    {
+      "date": "2027-08-15",
+      "name": "Independence Day",
+      "nameZh": "独立日"
+    },
+    {
+      "date": "2027-10-02",
+      "name": "Gandhi Jayanti",
+      "nameZh": "甘地诞辰"
+    },
+    {
+      "date": "2027-10-10",
+      "name": "Dussehra",
+      "nameZh": "十胜节"
+    },
+    {
+      "date": "2027-10-29",
+      "name": "Diwali",
+      "nameZh": "排灯节"
+    },
+    {
+      "date": "2027-12-25",
+      "name": "Christmas Day",
+      "nameZh": "圣诞节"
+    }
+  ]
+}
