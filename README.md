@@ -1,5 +1,9 @@
 # yearsheet-holidays-2027 · YearSheet 2027 Public Holidays Dataset
 
+[![Open YearSheet 2027](https://img.shields.io/badge/Live_Generator-YearSheet_2027-2563eb?style=for-the-badge)](https://suyuelab.com/yearsheet/?ref=gh_holidays_2027)
+[![24x36 Arch D Print Guide](https://img.shields.io/badge/Guide-24x36_Engineering_Print-0f172a?style=for-the-badge)](https://suyuelab.com/24x36-wall-calendar-pdf-engineering-print/?ref=gh_holidays_2027)
+[![License: MIT](https://img.shields.io/badge/License-MIT-10b981?style=for-the-badge)](./LICENSE)
+
 Bilingual (English + Simplified Chinese) 2027 statutory/public holiday dataset covering **22 countries/regions**, extracted directly from [YearSheet 2027](https://suyuelab.com/yearsheet/?ref=gh_holidays_2027) — a browser-native `.ics` to print-ready vector wall calendar PDF generator.
 
 ![YearSheet 2027 Studio Wall Calendar](https://lab.hisuyue.com/media/ai100/20261215-1b880d1528-yearsheet-2027-studio-wall-cover.png)
